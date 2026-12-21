@@ -1,8 +1,8 @@
 import { Routes, Route } from "react-router";
-import { HomePage } from "./pages/HomePage";
-import { CheckoutPage } from "./pages/CheckoutPage";
-import { OrdersPage } from "./pages/OrdersPage";
-import { TrackingPage } from "./pages/TrackingPage";
+import { HomePage } from "./pages/jsx/HomePage";
+import { CheckoutPage } from "./pages/jsx/CheckoutPage";
+import { OrdersPage } from "./pages/jsx/OrdersPage";
+import { TrackingPage } from "./pages/jsx/TrackingPage";
 import "./App.css";
 
 function App() {
