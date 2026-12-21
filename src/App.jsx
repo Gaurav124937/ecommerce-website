@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router";
 import { HomePage } from "./pages/HomePage";
+import { CheckoutPage } from "./pages/CheckoutPage";
 import "./App.css";
 
 function App() {
@@ -8,6 +9,7 @@ function App() {
       {/* shortcut for path='/' is index */}
       {/*<Route path="/" element={<HomePage />}></Route>*/}
       <Route index element={<HomePage />} />
+      <Route path = "checkout" element={<CheckoutPage />} />
     </Routes>
   );
 }
